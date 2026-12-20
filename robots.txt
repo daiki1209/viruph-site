@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://viruph.com
+Sitemap: https://viruph.com/sitemap.xml
